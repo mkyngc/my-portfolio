@@ -176,3 +176,5 @@ img { display: block; max-width: 100%; }
 /* Spam-trap field: hidden from visitors and assistive technology. */
 .form-honeypot { position: absolute !important; left: -10000px !important; width: 1px !important; height: 1px !important; opacity: 0 !important; pointer-events: none !important; }
 .contact-form button[disabled] { opacity: .65; cursor: wait; }
+/* Same arrow on every device (replaces the ↗ text glyph, which phones draw differently) */
+.arrow-icon { display: inline-block; flex: none; width: 1em; height: 1em; vertical-align: -.12em; margin-left: .35em; }

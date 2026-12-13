@@ -36,9 +36,9 @@
   .section-heading { margin-bottom: 45px; }
   .section-heading h2, .contact h2 { font-size: clamp(39px, 11vw, 58px); }
   .about-layout { grid-template-columns: 1fr; gap: 25px; }
-  .about-side { min-height: 320px; }
-  .about-photo { top: 32px; left: 5px; width: min(68%, 230px); }
-  .side-note { bottom: 10px; }
+  .about-side { min-height: 0; padding-bottom: 8px; }
+  .about-photo { margin-top: 28px; width: min(68%, 240px); }
+  .side-note { margin-top: 30px; }
   .about-copy p { font-size: 16px; }
   .section-heading-row { display: block; }
   .heading-aside { margin-top: 20px; }

@@ -45,7 +45,6 @@
   .project-grid { grid-template-columns: 1fr; gap: 24px; }
   .project-row { grid-template-columns: 1fr; gap: 24px; padding: 16px; }
   .project-image { min-height: 0; height: clamp(170px, 54vw, 280px); align-self: start; }
-  .project-photo { padding: 10px; }
   .project-details { padding: 0 2px 6px; }
   .mock-window { width: 85%; height: 70%; }
   .mock-main { padding: 13px; }

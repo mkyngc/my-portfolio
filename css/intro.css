@@ -1,0 +1,13 @@
+/* Opening signature animation */
+.intro { position: fixed; z-index: 200; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 45%, #435146 0%, #26382D 45%, #1B2922 100%); transition: opacity .9s ease, visibility .9s ease; }
+.intro.is-hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+.intro-mark { width: min(260px, 58vw); }
+.intro-mark svg { width: 100%; overflow: visible; }
+.signature-path { fill: none; stroke: #E8EBDD; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 900; stroke-dashoffset: 900; animation: write-signature 2.3s cubic-bezier(.6,0,.3,1) forwards; }
+@keyframes write-signature { to { stroke-dashoffset: 0; } }
+.intro-caption { margin: 10px 0 0; color: #B8C5B7; font-size: 12px; letter-spacing: .28em; text-transform: uppercase; opacity: 0; animation: intro-fade .7s 1.5s forwards; }
+.intro-name { color: #F2F0E8; font: 46px var(--font-script); opacity: 0; animation: intro-fade .8s 1.7s forwards; }
+.intro-skip { position: absolute; right: 6vw; bottom: 5vh; border: 0; background: transparent; color: #C4D0C2; font-size: 13px; letter-spacing: .1em; cursor: pointer; opacity: 0; animation: intro-fade .5s 1.2s forwards; }
+.intro-skip span { margin-left: 8px; }
+@keyframes intro-fade { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .signature-path { animation-duration: .01ms; animation-delay: 0ms; stroke-dashoffset: 0; } .intro-caption, .intro-name, .intro-skip { animation-duration: .01ms; animation-delay: 0ms; opacity: 1; } }
